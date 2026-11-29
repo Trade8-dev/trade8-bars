@@ -55,7 +55,7 @@ graph TD
     end
     FD -- "SSE (group trade8:bars, filter trade:printed)" --> CONSUMERS
     CRON -- "POST /v1/eod" --> API
-    API -- "JWT via BFF" --> APP[etrader charts / Dash RFW]
+    API -- "JWT via BFF" --> APP[etrader charts / Dash SDUI]
     ST -- "outbox rows via shell relay" --> BUS[sentin8:bus]
     ST -- "audit rows" --> SYS[sentin8:sys]
 ```

@@ -49,7 +49,7 @@ fn extend_router(app: Router<Arc<BarsState>>, _state: Arc<BarsState>) -> Router<
     app.route("/v1/bars", get(query_bars))
         .route("/v1/bars/latest", get(latest_bars))
         .route("/v1/eod", get(list_eod).post(finalize_eod))
-        // Admin RFW pages.
+        // Admin SDUI pages.
         .route("/v1/admin/ui/{*page}", get(admin_ui::get_admin_ui))
         // ── Shield policy-admin API (shared
         // implementation; handlers generic over this state via HasPolicyAdmin).

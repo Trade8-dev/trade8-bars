@@ -42,7 +42,7 @@ graph TD
         DB["(db trade8 / schema bars)"]
         ST["sentin8:storage<br/>cold tier (designed)"]
     end
-    APP[etrader / Dash RFW]
+    APP[etrader / Dash SDUI]
     FEED -- "SSE trade8:feed:trade:printed (group trade8:bars)" --> CONSUMERS
     CONSUMERS --> ENGINE
     ENGINE --> HISTORY
@@ -185,7 +185,7 @@ erDiagram
 | `GET /v1/eod` | `trade8:report:eod:read` | day-report list |
 | `POST /v1/eod` | `trade8:report:eod:read` (cron-run mirror) | EOD finalize (Cron proxy-back) |
 
-### Admin (RFW `GET /v1/admin/ui/{page}`)
+### Admin (SDUI `GET /v1/admin/ui/{page}`)
 
 | Page | Data endpoint |
 |---|---|

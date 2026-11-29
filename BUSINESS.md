@@ -27,7 +27,7 @@
 | EOD finalization | Close all buckets, persist daily bars, complete the day report |
 | Day reports | Prints, active symbols, completion, archive references |
 | Cold tier (designed) | Monthly columnar archive objects per symbol×interval via Sentin8:Storage |
-| Admin workspace | RFW pages: coverage (symbol × interval freshness), EOD reports |
+| Admin workspace | SDUI pages: coverage (symbol × interval freshness), EOD reports |
 
 ### What the service does NOT own (business boundary)
 
