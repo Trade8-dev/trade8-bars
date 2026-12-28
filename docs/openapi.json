@@ -789,7 +789,7 @@
     "schemas": {
       "AdminCoverageRow": {
         "type": "object",
-        "description": "Coverage row for the bars admin page (OAPEC-9 typed body).",
+        "description": "Coverage row for the bars admin page (typed body).",
         "required": [
           "symbol_id",
           "interval",
@@ -1381,7 +1381,7 @@
       },
       "HealthInfo": {
         "type": "object",
-        "description": "Liveness/build identity (OAPEC-9 typed body).",
+        "description": "Liveness/build identity (typed body).",
         "required": [
           "status",
           "service",
